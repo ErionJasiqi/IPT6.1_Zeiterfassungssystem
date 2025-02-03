@@ -5,7 +5,7 @@ Zeiterfassungssystem für Mitarbeiter.
 
 ## Planung
 
-`
+
 | Datum | Auftrag | 
 | -------- | -------- | 
 | 27.01.25 | Gruppen, Thema und Plan Festlegen|
@@ -23,4 +23,3 @@ Zeiterfassungssystem für Mitarbeiter.
 |19.05.25  | Dokumentation und Markdowns verbessern und beenden  | 
 | 26.05.25 | Allgemeine Verbesserungen | 
 | 02.06.25 | Projektabgabe | 
-`

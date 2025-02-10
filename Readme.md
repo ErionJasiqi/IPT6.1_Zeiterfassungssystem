@@ -1,0 +1,1 @@
+[Dokumentation](https://gitlab.com/Eri1337/ipt6.1_projekt_zeiterfassungssystem/-/blob/main/Dokumentation.md)

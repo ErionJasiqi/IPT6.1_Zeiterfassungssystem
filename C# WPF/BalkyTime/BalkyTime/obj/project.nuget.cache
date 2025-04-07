@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "gQ8cf4LCvhA=",
+  "dgSpecHash": "fvfRkgOwGr0=",
   "success": true,
   "projectFilePath": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\kayna\\.nuget\\packages\\extended.wpf.toolkit\\4.7.25104.5739\\extended.wpf.toolkit.4.7.25104.5739.nupkg.sha512"
+  ],
   "logs": []
 }

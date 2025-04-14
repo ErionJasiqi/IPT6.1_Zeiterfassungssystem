@@ -20,6 +20,16 @@ namespace BalkyTime
             InitializeComponent();
         }
 
+        public EintragDialog(Dashboard.Zeiteintrag bestehenderEintrag) : this()
+        {
+            if (DateTime.TryParse(bestehenderEintrag.Datum, out var parsedDatum))
+                DatePickerDatum.SelectedDate = parsedDatum;
+
+            MaskedStartzeit.Text = bestehenderEintrag.Startzeit;
+            MaskedEndzeit.Text = bestehenderEintrag.Endzeit;
+            TextBoxEintrag.Text = bestehenderEintrag.Eintrag;
+        }
+
         private void Speichern_Click(object sender, RoutedEventArgs e)
         {
             if (DatePickerDatum.SelectedDate == null ||

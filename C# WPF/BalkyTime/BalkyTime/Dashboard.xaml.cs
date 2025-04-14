@@ -54,9 +54,32 @@ namespace BalkyTime
                     Mitarbeiter = AktiverBenutzer.ToString()
                 };
 
-                var liste = (List<Zeiteintrag>)DatenTabelle.ItemsSource;
+                var liste = DatenTabelle.ItemsSource as List<Zeiteintrag> ?? new List<Zeiteintrag>();
                 liste.Add(neuerEintrag);
 
+                DatenTabelle.ItemsSource = null;
+                DatenTabelle.ItemsSource = liste;
+            }
+        }
+
+        private void Bearbeiten_Click(object sender, RoutedEventArgs e)
+        {
+            var button = sender as FrameworkElement;
+            var eintrag = button?.DataContext as Zeiteintrag;
+            if (eintrag == null) return;
+
+            var dialog = new EintragDialog(eintrag);
+            dialog.Owner = this;
+            dialog.ShowDialog();
+
+            if (dialog.Abgespeichert)
+            {
+                eintrag.Datum = dialog.Datum;
+                eintrag.Startzeit = dialog.Startzeit;
+                eintrag.Endzeit = dialog.Endzeit;
+                eintrag.Eintrag = dialog.Eintrag;
+
+                var liste = DatenTabelle.ItemsSource as List<Zeiteintrag> ?? new List<Zeiteintrag>();
                 DatenTabelle.ItemsSource = null;
                 DatenTabelle.ItemsSource = liste;
             }

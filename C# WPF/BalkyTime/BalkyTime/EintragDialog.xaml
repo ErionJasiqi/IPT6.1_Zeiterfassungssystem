@@ -22,14 +22,14 @@
                 <xctk:MaskedTextBox x:Name="MaskedStartzeit"
                                     Mask="00:00"
                                     PromptChar="_"
-                                    Margin="0,5,0,10"
+                                    Margin="0,5,350,10"
                                     Width="100"/>
 
                 <TextBlock Text="Endzeit:"/>
                 <xctk:MaskedTextBox x:Name="MaskedEndzeit"
                                     Mask="00:00"
                                     PromptChar="_"
-                                    Margin="0,5,0,10"
+                                    Margin="0,5,350,10"
                                     Width="100"/>
 
                 <TextBlock Text="Eintrag:"/>

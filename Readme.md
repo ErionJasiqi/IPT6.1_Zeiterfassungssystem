@@ -23,3 +23,11 @@ Zeiterfassungssystem für Mitarbeiter.
 |19.05.25  | Dokumentation und Markdowns verbessern und beenden  | 
 | 26.05.25 | Allgemeine Verbesserungen | 
 | 02.06.25 | Projektabgabe | 
+
+
+## Modelle & Diagramme
+![IPT_6.1_UML_Diagramm.drawio](/uploads/d992e7090b28324a1ad8b4a4b8e0f84e/IPT_6.1_UML_Diagramm.drawio.png)
+
+![IPT6.1_ER_Modell.drawio](/uploads/a3b3e84911e762f262dfc2d6ff9e28f4/IPT6.1_ER_Modell.drawio.png)
+
+![IPT6.1_Mockup](/uploads/ea5af7d2453b82218b850eb8f50707ef/IPT6.1_Mockup.png)

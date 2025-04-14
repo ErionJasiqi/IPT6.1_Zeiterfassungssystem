@@ -15,7 +15,7 @@ namespace BalkyTime
             string nachname = TextBoxNachname.Text.Trim();
             string passwort = PasswortBox.Password;
 
-            if (vorname == "Hansruedi" && nachname == "Bommeli" && passwort == "1234")
+            if (vorname == "admin" && nachname == "admin" && passwort == "admin")
             {
                 Benutzer benutzer = new Benutzer
                 {

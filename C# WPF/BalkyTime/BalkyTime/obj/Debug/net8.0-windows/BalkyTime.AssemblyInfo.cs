@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BalkyTime")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fedfa6317879dd6159024ce39d7bd3b15490d0bd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e7e98d5f888720ae26f75033b342b3e52b24a68b")]
 [assembly: System.Reflection.AssemblyProductAttribute("BalkyTime")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BalkyTime")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

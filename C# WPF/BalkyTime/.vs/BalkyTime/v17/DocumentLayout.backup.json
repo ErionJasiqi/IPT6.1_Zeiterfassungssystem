@@ -7,16 +7,20 @@
       "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\eintragdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\eintragdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,66 +42,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "BalkyTime\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml",
-              "RelativeToolTip": "BalkyTime\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-03-31T08:31:18.443Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "EintragDialog.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml.cs",
-              "RelativeDocumentMoniker": "BalkyTime\\EintragDialog.xaml.cs",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml.cs",
-              "RelativeToolTip": "BalkyTime\\EintragDialog.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Program.cs",
+              "RelativeDocumentMoniker": "BalkyTime\\Program.cs",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Program.cs",
+              "RelativeToolTip": "BalkyTime\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-04T08:55:03.017Z",
+              "WhenOpened": "2025-05-12T08:55:10.15Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "EintragDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
-              "RelativeDocumentMoniker": "BalkyTime\\EintragDialog.xaml",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
-              "RelativeToolTip": "BalkyTime\\EintragDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-04-04T08:54:45.86Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Dashboard.xaml",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
-              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
-              "RelativeToolTip": "BalkyTime\\Dashboard.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-03-31T09:25:01.267Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Dashboard.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
-              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml.cs",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
-              "RelativeToolTip": "BalkyTime\\Dashboard.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-03T09:04:42.037Z"
             },
             {
               "$type": "Document",
@@ -115,6 +73,68 @@
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "EintragDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
+              "RelativeDocumentMoniker": "BalkyTime\\EintragDialog.xaml",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
+              "RelativeToolTip": "BalkyTime\\EintragDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-04T08:54:45.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
+              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
+              "RelativeToolTip": "BalkyTime\\Dashboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-31T09:25:01.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EintragDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml.cs",
+              "RelativeDocumentMoniker": "BalkyTime\\EintragDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml.cs",
+              "RelativeToolTip": "BalkyTime\\EintragDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T08:55:03.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
+              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
+              "RelativeToolTip": "BalkyTime\\Dashboard.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:04:42.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BalkyTime\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml",
+              "RelativeToolTip": "BalkyTime\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-31T08:31:18.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Benutzer.cs",
               "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Benutzer.cs",
               "RelativeDocumentMoniker": "BalkyTime\\Benutzer.cs",
@@ -122,7 +142,8 @@
               "RelativeToolTip": "BalkyTime\\Benutzer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-04T08:21:18.942Z"
+              "WhenOpened": "2025-04-04T08:21:18.942Z",
+              "EditorCaption": ""
             }
           ]
         }

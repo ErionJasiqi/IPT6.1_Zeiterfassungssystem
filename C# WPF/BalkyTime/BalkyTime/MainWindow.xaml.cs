@@ -1,37 +1,23 @@
-﻿using System.Windows;
-
-namespace BalkyTime
+﻿private void ButtonWeiter_Click(object sender, RoutedEventArgs e)
 {
-    public partial class MainWindow : Window
+    string vorname = TextBoxVorname.Text.Trim();
+    string nachname = TextBoxNachname.Text.Trim();
+    string passwort = PasswortBox.Password;
+
+    if (vorname == "admin" && nachname == "admin" && passwort == "admin")
     {
-        public MainWindow()
+        Benutzer benutzer = new Benutzer
         {
-            InitializeComponent();
-        }
+            Vorname = vorname,
+            Nachname = nachname
+        };
 
-        private void ButtonWeiter_Click(object sender, RoutedEventArgs e)
-        {
-            string vorname = TextBoxVorname.Text.Trim();
-            string nachname = TextBoxNachname.Text.Trim();
-            string passwort = PasswortBox.Password;
-
-            if (vorname == "admin" && nachname == "admin" && passwort == "admin")
-            {
-                Benutzer benutzer = new Benutzer
-                {
-                    Vorname = vorname,
-                    Nachname = nachname
-                };
-
-                Dashboard dashboardFenster = new Dashboard(benutzer);
-                dashboardFenster.Show();
-                this.Close();
-            }
-            else
-            {
-                MessageBox.Show("Zugangsdaten sind falsch.", "Fehler", MessageBoxButton.OK, MessageBoxImage.Error);
-            }
-
-        }
+        Dashboard dashboardFenster = new Dashboard(benutzer);
+        dashboardFenster.Show();
+        this.Close();
+    }
+    else
+    {
+        MessageBox.Show("Zugangsdaten sind falsch.", "Fehler", MessageBoxButton.OK, MessageBoxImage.Error);
     }
 }

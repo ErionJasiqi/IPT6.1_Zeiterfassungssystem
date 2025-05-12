@@ -83,3 +83,21 @@ C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\i
 C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.pdb
 C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.genruntimeconfig.cache
 C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\ref\BalkyTime.dll
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.AssemblyReference.cache
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\Dashboard.baml
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\EintragDialog.baml
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\Dashboard.g.cs
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\EintragDialog.g.cs
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime_MarkupCompile.cache
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.g.resources
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.AssemblyInfoInputs.cache
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.AssemblyInfo.cs
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.CoreCompileInputs.cache
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.sourcelink.json
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.dll
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\refint\BalkyTime.dll
+C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.pdb

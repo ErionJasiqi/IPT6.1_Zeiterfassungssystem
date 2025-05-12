@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Data.Entity.Infrastructure;
-using System.Data.SQLite;
+using Microsoft.Data.Sqlite;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -14,7 +14,7 @@ namespace BalkyTime
     static void Main()
     {
       // Verbindung zur (neuen oder bestehenden) Datenbank
-      var connection = new SqliteConnection("Data Source=databaseFile");
+      var connection = new SqliteConnection("Data Source=BalkyTime.db");
       connection.Open();
 
       // Tabelle erstellen

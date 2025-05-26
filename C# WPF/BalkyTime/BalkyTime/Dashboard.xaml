@@ -1,0 +1,94 @@
+﻿<Window x:Class="BalkyTime.Dashboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="BalkyTime - Übersicht"
+        MinHeight="450" MinWidth="700"
+        Height="500" Width="900"
+        WindowStartupLocation="CenterScreen"
+        Background="Black">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0" Background="DarkRed" LastChildFill="False">
+            <Viewbox Stretch="Uniform" Height="40" Margin="10,0" VerticalAlignment="Center" DockPanel.Dock="Left">
+                <TextBlock Text="BalkyTime"
+                           Foreground="White"
+                           FontWeight="Bold"/>
+            </Viewbox>
+
+            <Border Background="White"
+                    CornerRadius="10"
+                    Padding="10,4"
+                    VerticalAlignment="Center"
+                    Margin="0,0,10,0"
+                    DockPanel.Dock="Right">
+                <TextBlock x:Name="BenutzerTextBlock"
+                           Foreground="Black"
+                           FontWeight="Bold"
+                           FontSize="14"
+                           VerticalAlignment="Center"/>
+            </Border>
+
+            <Button Content="Logout"
+                    Background="LightGray"
+                    Foreground="Black"
+                    FontWeight="Bold"
+                    BorderThickness="0"
+                    Width="80"
+                    Height="30"
+                    Margin="0,0,10,0"
+                    VerticalAlignment="Center"
+                    DockPanel.Dock="Right"
+                    Click="Logout_Click"/>
+        </DockPanel>
+
+        <Viewbox Grid.Row="1" Stretch="Uniform">
+            <Grid Width="900" Height="450" Margin="20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Button Content="Neuer Eintrag"
+                        Width="150"
+                        Height="35"
+                        FontWeight="Bold"
+                        HorizontalAlignment="Left"
+                        Margin="0,0,0,10"
+                        Click="NeueEintrag_Click"/>
+
+                <DataGrid Grid.Row="1"
+                          x:Name="DatenTabelle"
+                          AutoGenerateColumns="False"
+                          HeadersVisibility="Column"
+                          CanUserAddRows="False"
+                          FontSize="14"
+                          GridLinesVisibility="All"
+                          Background="#E0E0E0"
+                          HorizontalAlignment="Stretch"
+                          VerticalAlignment="Stretch">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Datum" Binding="{Binding Datum}" Width="*"/>
+                        <DataGridTextColumn Header="Startzeit" Binding="{Binding Startzeit}" Width="*"/>
+                        <DataGridTextColumn Header="Endzeit" Binding="{Binding Endzeit}" Width="*"/>
+                        <DataGridTextColumn Header="Eintrag" Binding="{Binding Eintrag}" Width="*"/>
+                        <DataGridTextColumn Header="Mitarbeiter" Binding="{Binding Mitarbeiter}" Width="*"/>
+                        <DataGridTemplateColumn Header="Aktion" Width="Auto">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Button Content="Bearbeiten"
+                                            Padding="5,2"
+                                            Margin="5"
+                                            Click="Bearbeiten_Click"/>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Viewbox>
+    </Grid>
+</Window>

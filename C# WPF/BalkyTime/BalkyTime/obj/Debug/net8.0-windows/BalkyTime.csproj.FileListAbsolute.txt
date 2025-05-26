@@ -41,48 +41,23 @@ C:\Users\kayna\OneDrive\Belgeler\IPT_6.1\ipt6.1_projekt_zeiterfassungssystem\C# 
 C:\Users\kayna\OneDrive\Belgeler\IPT_6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
 C:\Users\kayna\OneDrive\Belgeler\IPT_6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.AssemblyReference.cache
 C:\Users\kayna\OneDrive\Belgeler\IPT_6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.Up2Date
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\BalkyTime.exe
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\BalkyTime.deps.json
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\BalkyTime.runtimeconfig.json
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\BalkyTime.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\BalkyTime.pdb
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.AssemblyReference.cache
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\Dashboard.baml
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\EintragDialog.baml
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\MainWindow.baml
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\Dashboard.g.cs
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\EintragDialog.g.cs
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\MainWindow.g.cs
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\App.g.cs
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime_MarkupCompile.cache
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.g.resources
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.AssemblyInfoInputs.cache
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.AssemblyInfo.cs
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.CoreCompileInputs.cache
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.Up2Date
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\refint\BalkyTime.dll
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.pdb
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.genruntimeconfig.cache
-C:\Users\erion_en333sn\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\ref\BalkyTime.dll
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.AssemblyReference.cache
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\Dashboard.baml
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\EintragDialog.baml
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\Dashboard.g.cs
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\EintragDialog.g.cs
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime_MarkupCompile.cache
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.g.resources
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.AssemblyInfoInputs.cache
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.AssemblyInfo.cs
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.CoreCompileInputs.cache
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.dll
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\refint\BalkyTime.dll
+C:\Users\kayna\Downloads\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.pdb
 C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\BalkyTime.csproj.AssemblyReference.cache
 C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\Dashboard.baml
 C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\obj\Debug\net8.0-windows\EintragDialog.baml

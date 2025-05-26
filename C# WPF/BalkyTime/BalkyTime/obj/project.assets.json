@@ -444,11 +444,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
+      "projectUniqueName": "C:\\Users\\kayna\\Downloads\\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
       "projectName": "BalkyTime",
-      "projectPath": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
+      "projectPath": "C:\\Users\\kayna\\Downloads\\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
       "packagesPath": "C:\\Users\\kayna\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\obj\\",
+      "outputPath": "C:\\Users\\kayna\\Downloads\\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf (3)\\ipt6.1_projekt_zeiterfassungssystem-WPF_Yusuf\\C# WPF\\BalkyTime\\BalkyTime\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

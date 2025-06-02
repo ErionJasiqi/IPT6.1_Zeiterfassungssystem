@@ -5,7 +5,7 @@ Bei diesem Projekt handelt es sich um ein Zeiterfassungssystem, das Mitarbeitend
 ## Funktionen
 <p>Login: Man kann sich mit Vorname, Nachname und Passwort anmelden.
 <p>Logout: Man kann sich abmelden nachdem man sich angemeldet hat.
-<p>Edit: Man kann die Einträge nachdem Anmelden editieren. 
+<p>Bearbeiten: Man kann die Einträge nachdem Anmelden editieren. 
 <p>Neuer Eintrag: Wenn man eine Aufgabe erledigt hat, kann man diese eintragen.
 
 ## Planung

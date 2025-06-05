@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = BalkyTime
-build_property.ProjectDir = C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\
+build_property.ProjectDir = C:\Users\erion_en333sn\Documents\Gitlab Projects\IPT6.1\KORREKTE_GIT_REPO\ipt6.1_projekt_zeiterfassungssystem\C# WPF\BalkyTime\BalkyTime\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

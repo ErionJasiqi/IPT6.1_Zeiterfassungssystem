@@ -443,11 +443,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\erion_en333sn\\Documents\\Gitlab Projects\\IPT6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
+      "projectUniqueName": "C:\\Users\\erion_en333sn\\Documents\\Gitlab Projects\\IPT6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
       "projectName": "BalkyTime",
-      "projectPath": "C:\\Users\\erion_en333sn\\Documents\\Gitlab Projects\\IPT6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
+      "projectPath": "C:\\Users\\erion_en333sn\\Documents\\Gitlab Projects\\IPT6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\BalkyTime.csproj",
       "packagesPath": "C:\\Users\\erion_en333sn\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\erion_en333sn\\Documents\\Gitlab Projects\\IPT6.1\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\obj\\",
+      "outputPath": "C:\\Users\\erion_en333sn\\Documents\\Gitlab Projects\\IPT6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\erion_en333sn\\AppData\\Roaming\\NuGet\\NuGet.Config",

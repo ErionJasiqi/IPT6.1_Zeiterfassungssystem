@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Data.SQLite;
+using Microsoft.Data.Sqlite;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,11 +10,11 @@ namespace Library
     class DBConnection
     {
         private static DBConnection instanz;
-        public SQLiteConnection MyConnection;
+        public SqliteConnection MyConnection;
         private string ConnectionString = "Data Source=BalkyTime.db";
         private DBConnection()
         {
-            MyConnection = new SQLiteConnection(ConnectionString);
+            MyConnection = new SqliteConnection(ConnectionString);
         }
         public static DBConnection getinstanz()
         {

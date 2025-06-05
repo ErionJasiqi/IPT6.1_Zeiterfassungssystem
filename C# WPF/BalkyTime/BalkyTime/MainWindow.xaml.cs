@@ -1,6 +1,8 @@
 ﻿using System.Windows;
 using System.Windows.Controls;
 using BalkyTime;
+using System.IO;
+using Microsoft.Data.Sqlite;
 
 namespace BalkyTime
 {
@@ -9,6 +11,44 @@ namespace BalkyTime
     public MainWindow()
     {
       InitializeComponent();
+
+      DBExistance dbCheck = new DBExistance();
+      if (!dbCheck.FileExists("BalkyTime.db"))
+      {
+        CreateDB();
+      }
+    }
+
+    private void CreateDB()
+    {
+      
+      MessageBox.Show("keine Datenbank vorhanden, wird erstellt");
+
+
+      string dbPath = "BalkyTime.db";
+      string connectionString = $"Data Source={dbPath}";
+
+      using (var connection = new SqliteConnection(connectionString))
+      {
+        connection.Open();
+
+        string createUsersTable = @"
+            CREATE TABLE IF NOT EXISTS users (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                vorname TEXT NOT NULL,
+                nachname TEXT NOT NULL,
+                passwort TEXT NOT NULL
+            );";
+
+        using (var command = new SqliteCommand(createUsersTable, connection))
+        {
+          command.ExecuteNonQuery();
+        }
+      }
+
+      MessageBox.Show("Datenbank wurde erfolgreich erstellt.");
+
+
     }
 
     private void ButtonWeiter_Click(object sender, RoutedEventArgs e)

@@ -18,6 +18,16 @@ namespace BalkyTime
       InitializeComponent();
     }
 
+    public EintragDialog(Zeiteintrag eintrag) : this()
+    {
+      if (DateTime.TryParseExact(eintrag.Datum, "dd.MM.yyyy", null, System.Globalization.DateTimeStyles.None, out var parsedDate))
+        DatePickerDatum.SelectedDate = parsedDate;
+
+      MaskedStartzeit.Text = eintrag.Startzeit;
+      MaskedEndzeit.Text = eintrag.Endzeit;
+      TextBoxEintrag.Text = eintrag.Eintrag;
+    }
+
     private void Speichern_Click(object sender, RoutedEventArgs e)
     {
       if (DatePickerDatum.SelectedDate == null ||
@@ -28,10 +38,10 @@ namespace BalkyTime
         return;
       }
 
-      // Convert to SQLite-friendly date format
+ 
       string datumSql = DatePickerDatum.SelectedDate?.ToString("yyyy-MM-dd") ?? "";
 
-      // Insert into SQLite
+
       string connectionString = "Data Source=mydb.db;Version=3;";
       try
       {

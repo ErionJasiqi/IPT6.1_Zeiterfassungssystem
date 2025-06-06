@@ -6,8 +6,10 @@ using Microsoft.Data.Sqlite;
 
 namespace BalkyTime
 {
+
   public partial class MainWindow : Window
   {
+    public Benutzer AktiverBenutzer { get; set; }
 
 
     internal bool FileExists(string fileName)
@@ -30,7 +32,7 @@ namespace BalkyTime
 
     internal void CreateDB()
     {
-      
+
       MessageBox.Show("keine Datenbank vorhanden, wird erstellt");
 
 
@@ -59,13 +61,13 @@ namespace BalkyTime
 
       if (vorname == "admin" && nachname == "admin" && passwort == "admin")
       {
-        Benutzer benutzer = new Benutzer
+        AktiverBenutzer = new Benutzer
         {
           Vorname = vorname,
           Nachname = nachname
         };
 
-        Dashboard dashboardFenster = new Dashboard(benutzer);
+        Dashboard dashboardFenster = new Dashboard(AktiverBenutzer);
         dashboardFenster.Show();
         this.Close();
       }
@@ -74,60 +76,13 @@ namespace BalkyTime
         MessageBox.Show("Zugangsdaten sind falsch.", "Fehler", MessageBoxButton.OK, MessageBoxImage.Error);
       }
     }
-    private void Logout_Click(object sender, RoutedEventArgs e) 
+    private void Logout_Click(object sender, RoutedEventArgs e)
     {
-            MainWindow loginWindow = new MainWindow();
-            loginWindow.Show();
-            this.Close();
-        }
-
-    public void NeueEintrag_Click(object sender, RoutedEventArgs e)
-    {
-            EintragDialog dialog = new EintragDialog();
-            dialog.Owner = this;
-            dialog.ShowDialog();
-
-            if (dialog.Abgespeichert)
-            {
-                Zeiteintrag neuerEintrag = new Zeiteintrag
-                {
-                    Datum = dialog.Datum,
-                    Startzeit = dialog.Startzeit,
-                    Endzeit = dialog.Endzeit,
-                    Eintrag = dialog.Eintrag,
-                    Mitarbeiter = AktiverBenutzer.ToString()
-                };
-
-                var liste = (List<Zeiteintrag>)DatenTabelle.ItemsSource;
-                liste.Add(neuerEintrag);
-
-                DatenTabelle.ItemsSource = null;
-                DatenTabelle.ItemsSource = liste;
-            }
-        }
-
-    private void Bearbeiten_Click(object sender, RoutedEventArgs e)
-    {
-            var button = sender as FrameworkElement;
-            var eintrag = button?.DataContext as Zeiteintrag;
-            if (eintrag == null) return;
-
-            var dialog = new EintragDialog(eintrag);
-            dialog.Owner = this;
-            dialog.ShowDialog();
-
-            if (dialog.Abgespeichert)
-            {
-                eintrag.Datum = dialog.Datum;
-                eintrag.Startzeit = dialog.Startzeit;
-                eintrag.Endzeit = dialog.Endzeit;
-                eintrag.Eintrag = dialog.Eintrag;
-
-                DatenTabelle.ItemsSource = null;
-                DatenTabelle.ItemsSource = (List<Zeiteintrag>)DatenTabelle.ItemsSource;
-            }
+      MainWindow loginWindow = new MainWindow();
+      loginWindow.Show();
+      this.Close();
+    } 
         
     }
 
   }
-}

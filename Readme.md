@@ -4,7 +4,7 @@
 Bei diesem Projekt handelt es sich um ein Zeiterfassungssystem, das Mitarbeitenden ermöglicht, ihre Arbeitszeiten und Tätigkeiten zu erfassen.
 Das System unterstützt Funktionen zur Anmeldung und Abmeldung sowie zur Erstellung, Bearbeitung und Verwaltung von Einträgen. 
 ## Funktionen
-<p>Login: Man kann sich mit Vorname, Nachname und Passwort anmelden.
+<p>Login: Man kann sich mit Vorname, Nachname und Passwort anmelden. Es wurde kein Registerfunktion erstellt, da nach unserem Beispiel die Logindaten vom Unternehmen gegeben werden.
 <p>Logout: Man kann sich abmelden nachdem man sich angemeldet hat.
 <p>Bearbeiten: Man kann die Einträge nachdem Anmelden editieren. 
 <p>Neuer Eintrag: Wenn man eine Aufgabe erledigt hat, kann man diese eintragen.
@@ -28,19 +28,26 @@ Das System unterstützt Funktionen zur Anmeldung und Abmeldung sowie zur Erstell
 |12.05.25  | CRUD Interaktionen und Tests | 
 |19.05.25  | Dokumentation und Markdowns verbessern und beenden  | 
 | 26.05.25 | Allgemeine Verbesserungen | 
-| 02.06.25 | Projektabgabe | 
+| 06.06.25 | Projektabgabe | 
 
 ## Probleme
 <p> Login: Wir hatten Schwierigkeiten bei der Umsetzung der Login-Funktion, da wir beide wenig Erfahrung 
 im Umgang mit SQLite hatten und uns die Verbindung zwischen der Datenbank und C# anfangs Probleme bereitet hat.
 <p> SQLite: Wir hatten Probleme mit SQLite, weil wir noch keine Erfahrung damit hatten. Obwohl wir viel in der Dokumentation gelesen 
-haben, war die Syntax oft schwierig zu verstehen.
+haben, war die Syntax oft schwierig zu verstehen. 
 <p> Singleton: Mit dem Singleton hatten wir Schwierigkeiten, da wir vorher nie damit gearbeitet hatten und nicht genau wussten, was das ist. 
-Die Umsetzung fiel uns daher schwer
+Die Umsetzung fiel uns daher schwer. Trotzdessen haben wir ein funktionerenden Singleton für die Datenbankverbindung erstellen können (Siehe DBConnection.cs).
+
+## Fehlende Elemente
+<p>SQLite: Die Speicherung des User Inputs in die Datenbank fehlt. Obwohl eine Verbindung zur SQLite-Datenbank erfolgreich aufgebaut wurde, funktioniert die Speicherfunktion 
+für Benutzereingaben aktuell nicht. Benutzer können zwar Einträge im UI hinzufügen oder bearbeiten, jedoch werden diese Änderungen nicht dauerhaft in der Datenbank 
+gesichert. Sobald das Programm geschlossen wird, gehen alle neuen oder bearbeiteten Einträge verloren. Der Grund dafür ist, dass wir Probleme mit den Tabellen haben, welche wir nicht genau identifizieren können.
+Wir hatten Schwierigkeiten mit den Insert Intos mit den User Inputs.
+<p>Login: Die Loginfunktion fehlt teilweise. Der Grund dafür ist die Datenbankverbindung, da wir Probleme mit der Implementierung der Loginfunktion zur Datenbank hatten. Somit werden vorgegebene Logindaten benutzt.
 
 
 ## Aufgabenverteilung
-<p> Yusuf: Zuständig für Kreative, Dokumentation, Diagramme und WPF von Projekt und dessen oberflächlichen Funktionen
+<p> Yusuf: Zuständig für Kreatives, Dokumentation, Diagramme und WPF vom Projekt und dessen oberflächlichen Funktionen
 <p> Erion: Zuständig für Datenbank, dessen Verbindung zum Projekt, Erstellung von dem CRUD Funktionen und Verbesserungen beim WPF
 
 

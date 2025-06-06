@@ -8,18 +8,27 @@ namespace BalkyTime
 {
   public partial class MainWindow : Window
   {
+
+
+    internal bool FileExists(string fileName)
+    {
+      fileName = "BalkyTime.db";
+
+      var workingDirectory = Environment.CurrentDirectory;
+      var file = $"{workingDirectory}\\{fileName}";
+      return File.Exists(file);
+    }
     public MainWindow()
     {
       InitializeComponent();
 
-      DBExistance dbCheck = new DBExistance();
-      if (!dbCheck.FileExists("BalkyTime.db"))
+      if (!FileExists("BalkyTime.db"))
       {
         CreateDB();
       }
     }
 
-    private void CreateDB()
+    internal void CreateDB()
     {
       
       MessageBox.Show("keine Datenbank vorhanden, wird erstellt");
@@ -32,18 +41,8 @@ namespace BalkyTime
       {
         connection.Open();
 
-        string createUsersTable = @"
-            CREATE TABLE IF NOT EXISTS users (
-                id INTEGER PRIMARY KEY AUTOINCREMENT,
-                vorname TEXT NOT NULL,
-                nachname TEXT NOT NULL,
-                passwort TEXT NOT NULL
-            );";
-
-        using (var command = new SqliteCommand(createUsersTable, connection))
-        {
-          command.ExecuteNonQuery();
-        }
+        EintragTable.EnsureCreated(connection);
+        ProjektTable.EnsureCreated(connection);
       }
 
       MessageBox.Show("Datenbank wurde erfolgreich erstellt.");

@@ -11,7 +11,7 @@
             <RowDefinition Height="50"/>
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
-
+         
         <DockPanel Grid.Row="0" Background="DarkRed" LastChildFill="False">
             <Viewbox Stretch="Uniform" Height="40" Margin="10,0" VerticalAlignment="Center">
                 <TextBlock Text="BalkyTime"

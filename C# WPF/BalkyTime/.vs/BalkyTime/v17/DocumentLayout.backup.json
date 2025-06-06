@@ -3,24 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\eintragdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\eintragdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\eintrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\eintrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\eintragdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\eintragdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\mitarbeiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\mitarbeiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\eintragdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\eintragdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\dashboard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -29,14 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\standort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\standort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\mitarbeiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\mitarbeiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|solutionrelative:balkytime\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4D61BC6B-0A0B-403B-857E-7D8A702B8612}|BalkyTime\\BalkyTime.csproj|c:\\users\\kayna\\onedrive\\belgeler\\ipt_6.1\\korrekte_git_repo\\ipt6.1_projekt_zeiterfassungssystem\\c# wpf\\balkytime\\balkytime\\zeiteintrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -61,41 +61,56 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "EintragDialog.xaml",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
-              "RelativeDocumentMoniker": "BalkyTime\\EintragDialog.xaml",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
-              "RelativeToolTip": "BalkyTime\\EintragDialog.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-06-02T08:42:01.858Z"
+              "DocumentIndex": 0,
+              "Title": "Dashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
+              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
+              "RelativeToolTip": "BalkyTime\\Dashboard.xaml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwD0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:04:42.037Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BalkyTime\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BalkyTime\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAcwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T08:31:11.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml",
               "RelativeDocumentMoniker": "BalkyTime\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml",
               "RelativeToolTip": "BalkyTime\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-06-06T06:45:26.798Z"
+              "WhenOpened": "2025-06-06T06:45:26.798Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "BalkyTime\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\MainWindow.xaml.cs",
-              "RelativeToolTip": "BalkyTime\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAkwFUAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-03-31T08:31:11.413Z",
+              "DocumentIndex": 6,
+              "Title": "EintragDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
+              "RelativeDocumentMoniker": "BalkyTime\\EintragDialog.xaml",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml",
+              "RelativeToolTip": "BalkyTime\\EintragDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-02T08:42:01.858Z",
               "EditorCaption": ""
             },
             {
@@ -106,13 +121,52 @@
               "RelativeDocumentMoniker": "BalkyTime\\EintragDialog.xaml.cs",
               "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\EintragDialog.xaml.cs",
               "RelativeToolTip": "BalkyTime\\EintragDialog.xaml.cs",
-              "ViewState": "AQIAADoAAAAAAAAAAAAwwEkAAAA0AAAA",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwFUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-04T08:55:03.017Z"
+              "WhenOpened": "2025-04-04T08:55:03.017Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
+              "Title": "Mitarbeiter.cs",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Mitarbeiter.cs",
+              "RelativeDocumentMoniker": "BalkyTime\\Mitarbeiter.cs",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Mitarbeiter.cs",
+              "RelativeToolTip": "BalkyTime\\Mitarbeiter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T21:26:27.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
+              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
+              "RelativeToolTip": "BalkyTime\\Dashboard.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-02T08:31:16.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Eintrag.cs",
+              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Eintrag.cs",
+              "RelativeDocumentMoniker": "BalkyTime\\Eintrag.cs",
+              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Eintrag.cs",
+              "RelativeToolTip": "BalkyTime\\Eintrag.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T21:26:38.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Standort.cs",
               "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Standort.cs",
               "RelativeDocumentMoniker": "BalkyTime\\Standort.cs",
@@ -121,41 +175,6 @@
               "ViewState": "AQIAAAMAAAAAAAAAAAAAABIAAAAQAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-05T21:25:54.719Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Eintrag.cs",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Eintrag.cs",
-              "RelativeDocumentMoniker": "BalkyTime\\Eintrag.cs",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Eintrag.cs",
-              "RelativeToolTip": "BalkyTime\\Eintrag.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-05T21:26:38.184Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Dashboard.xaml",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
-              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml",
-              "RelativeToolTip": "BalkyTime\\Dashboard.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-06-02T08:31:16.895Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Mitarbeiter.cs",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Mitarbeiter.cs",
-              "RelativeDocumentMoniker": "BalkyTime\\Mitarbeiter.cs",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Mitarbeiter.cs",
-              "RelativeToolTip": "BalkyTime\\Mitarbeiter.cs",
-              "ViewState": "AQIAAAIAAAAAAAAAAAAowA0AAAA0AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-05T21:26:27.26Z"
             },
             {
               "$type": "Document",
@@ -168,18 +187,6 @@
               "ViewState": "AQIAAAkAAAAAAAAAAAAAAAwAAAAtAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-06-05T21:02:34.956Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Dashboard.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
-              "RelativeDocumentMoniker": "BalkyTime\\Dashboard.xaml.cs",
-              "ToolTip": "C:\\Users\\kayna\\OneDrive\\Belgeler\\IPT_6.1\\KORREKTE_GIT_REPO\\ipt6.1_projekt_zeiterfassungssystem\\C# WPF\\BalkyTime\\BalkyTime\\Dashboard.xaml.cs",
-              "RelativeToolTip": "BalkyTime\\Dashboard.xaml.cs",
-              "ViewState": "AQIAAB0AAAAAAAAAAAAtwC4AAAAFAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-03T09:04:42.037Z"
             },
             {
               "$type": "Document",

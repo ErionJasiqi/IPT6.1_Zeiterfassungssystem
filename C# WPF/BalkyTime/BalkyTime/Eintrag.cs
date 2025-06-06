@@ -11,16 +11,19 @@ namespace BalkyTime
 {
   public class Eintrag
   {
-    private const string _createSql = @"
-            create table if not exists Eintrag (
-                EintragId integer primary key autoincrement,
-                Datum text not null,
-                StartZeit text not null,
-                EndZeit text not null,
-                Inhalt text not null
-            );";
+        private const string _createSql = @"
+    CREATE TABLE IF NOT EXISTS Eintrag (
+        EintragId INTEGER PRIMARY KEY AUTOINCREMENT,
+        Datum TEXT NOT NULL,
+        StartZeit TEXT NOT NULL,
+        EndZeit TEXT NOT NULL,
+        Inhalt TEXT NOT NULL,
+        MitarbeiterId INTEGER NOT NULL,
+        FOREIGN KEY(MitarbeiterId) REFERENCES Mitarbeiter(MitarbeiterId)
+    );";
 
-    public static void EnsureCreated(SqliteConnection conn)
+
+        public static void EnsureCreated(SqliteConnection conn)
     {
       using var cmd = conn.CreateCommand();
       cmd.CommandText = _createSql;

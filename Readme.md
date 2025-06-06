@@ -52,8 +52,18 @@ Wir hatten Schwierigkeiten mit den Insert Intos mit den User Inputs.
 
 
 ## Modelle & Diagramme
-![IPT_6.1_UML_Diagramm.drawio](/uploads/d992e7090b28324a1ad8b4a4b8e0f84e/IPT_6.1_UML_Diagramm.drawio.png)
 
+### Relationales Modell
+![IPT_6.1_Relationales_Modell.drawio](/uploads/d992e7090b28324a1ad8b4a4b8e0f84e/IPT_6.1_UML_Diagramm.drawio.png)
+
+### ER Modell
 ![IPT6.1_ER_Modell.drawio](/uploads/a3b3e84911e762f262dfc2d6ff9e28f4/IPT6.1_ER_Modell.drawio.png)
 
+### UML Diagramm
+![IPT6.1_UML_Diagramm.drawio](/uploads/332b2db40a09ea7c5d708ec3d4e1e31e/IPT6.1_UML_Diagramm.drawio.png)
+
+### Flowchart
+![IPT_6.1_FlowChart](/uploads/87dca29f7afb5c6ad06ad4803860185d/IPT_6.1_FlowChart.png){width=157 height=548}
+
+### Mockup
 ![IPT6.1_Mockup](/uploads/ea5af7d2453b82218b850eb8f50707ef/IPT6.1_Mockup.png)

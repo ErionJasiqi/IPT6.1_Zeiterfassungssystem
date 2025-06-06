@@ -67,3 +67,6 @@ Wir hatten Schwierigkeiten mit den Insert Intos mit den User Inputs.
 
 ### Mockup
 ![IPT6.1_Mockup](/uploads/ea5af7d2453b82218b850eb8f50707ef/IPT6.1_Mockup.png)
+
+
+![IPT6.1_BalkyTime_Präsentation](/uploads/f56804a2fbe67aa71bf4bead19fed203/IPT6.1_BalkyTime_Präsentation.mp4)

@@ -30,5 +30,21 @@ namespace BalkyTime
                 }
             };
     }
+
+    private void Logout_Click(object sender, RoutedEventArgs e)
+    {
+
+    }
+
+    private void NeueEintrag_Click(object sender, RoutedEventArgs e)
+    {
+
+    }
+
+    private void Bearbeiten_Click(object sender, RoutedEventArgs e)
+    {
+
+    }
+
   }
 }

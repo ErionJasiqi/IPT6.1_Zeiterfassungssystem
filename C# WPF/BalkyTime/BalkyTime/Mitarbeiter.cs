@@ -14,7 +14,7 @@ namespace BalkyTime
             create table if not exists Mitarbeiter (
                 MitarbeiterId integer primary key autoincrement,
                 Nachname text not null,
-                Vorname text not null,
+                Vorname text not null
             );";
 
     public static void EnsureCreated(SqliteConnection conn)

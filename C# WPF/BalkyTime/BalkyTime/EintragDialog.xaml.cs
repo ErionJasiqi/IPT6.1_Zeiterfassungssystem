@@ -34,5 +34,11 @@ namespace BalkyTime
     {
       return TimeSpan.TryParse(zeit, out _);
     }
+
+    private void DatePickerDatum_Loaded(object sender, RoutedEventArgs e) 
+    {
+    
+    }
+
   }
 }

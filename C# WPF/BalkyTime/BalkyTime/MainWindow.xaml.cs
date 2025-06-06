@@ -41,8 +41,9 @@ namespace BalkyTime
       {
         connection.Open();
 
-        EintragTable.EnsureCreated(connection);
-        ProjektTable.EnsureCreated(connection);
+        Eintrag.EnsureCreated(connection);
+        Mitarbeiter.EnsureCreated(connection);
+        Standort.EnsureCreated(connection);
       }
 
       MessageBox.Show("Datenbank wurde erfolgreich erstellt.");
@@ -73,5 +74,20 @@ namespace BalkyTime
         MessageBox.Show("Zugangsdaten sind falsch.", "Fehler", MessageBoxButton.OK, MessageBoxImage.Error);
       }
     }
+    private void Logout_Click(object sender, RoutedEventArgs e) 
+    {
+    
+    }
+
+    private void NeueEintrag_Click(object sender, RoutedEventArgs e)
+    {
+
+    }
+
+    private void Bearbeiten_Click(object sender, RoutedEventArgs e)
+    {
+
+    }
+
   }
 }
